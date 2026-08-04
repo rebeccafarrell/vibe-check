@@ -2,7 +2,7 @@
 
 A music recommender in a single HTML file. Answer six questions about genre, mood, energy, era, vocals and setting, and it matches you with a song from a hand-curated library of 99 tracks.
 
-**Try it:** https://REPLACE_WITH_PAGES_URL
+**Try it:** https://rebeccafarrell.github.io/vibe-check/
 
 No build step, no dependencies, no accounts, no network calls. Everything runs in the browser.
 
